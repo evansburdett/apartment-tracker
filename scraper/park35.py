@@ -576,6 +576,15 @@ def main() -> int:
     snapshot["fetch_stats"] = f.stats
 
     DATA.mkdir(exist_ok=True)
+    prev = {}
+    try:
+        prev = json.loads((DATA / "latest.json").read_text())
+    except Exception:
+        pass
+    snapshot["attempts_today"] = (prev.get("attempts_today", 1) + 1) if prev.get("date") == snapshot["date"] else 1
+    if snapshot["status"] != "ok" and prev.get("date") == snapshot["date"] and prev.get("status") == "ok":
+        print("keeping today's earlier good snapshot", file=sys.stderr)
+        return 1
     (DATA / "latest.json").write_text(json.dumps(snapshot, indent=1), encoding="utf-8")
     if snapshot["units"]:
         append_history(snapshot)
