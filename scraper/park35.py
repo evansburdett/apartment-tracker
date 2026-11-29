@@ -132,7 +132,7 @@ class Fetcher:
         .find(e => e.children.length === 0 && /^\s*Interactive Map\s*$/i.test(e.textContent));
       if (tab) tab.click();
       let html = null;
-      for (let k = 0; k < 60 && !html; k++) {
+      for (let k = 0; k < 40 && !html; k++) {
         await new Promise(res => setTimeout(res, 500));
         for (const f of document.querySelectorAll('iframe')) {
           try {
@@ -468,8 +468,17 @@ def main() -> int:
             # The map endpoint only answers inside the site's own iframe, so open the
             # floor plans page, click "Interactive Map", and read the iframe's DOM.
             map_dates = [(today + dt.timedelta(days=o)).isoformat() for o in MAP_OFFSETS_DAYS]
-            round1 = f.batch({"urls": [j["url"] for j in index_jobs], "map_dates": map_dates},
+            # One browser session for the default map plus the later windows. If that
+            # times out at ScrapingBee, fall back to one session per window.
+            round1 = f.batch({"urls": [], "map_dates": map_dates},
                              start_url=FLOORPLAN_INDEX_PAGES[1], read_map=True)
+            if not round1.get("__map__"):
+                print("combined map session failed; splitting by window", file=sys.stderr)
+                round1 = f.batch({"urls": []}, start_url=FLOORPLAN_INDEX_PAGES[1], read_map=True)
+                for d in map_dates:
+                    part = f.batch({"urls": [], "map_dates": [d]}, start_url=FLOORPLAN_INDEX_PAGES[1], read_map=True)
+                    if part.get("__map__" + d):
+                        round1["__map__" + d] = part["__map__" + d]
             beans = round1.pop("__map__", None)
             extra_maps = [round1.pop("__map__" + d, None) for d in map_dates]
         save_raw("beans_map.html", beans)
@@ -489,7 +498,7 @@ def main() -> int:
 
         fp_links: dict[str, str] = {}
         for h in round1.values():
-            fp_links.update(parse_floorplan_links(h))
+            fp_links.update(parse_floorplan_links(h or ""))
         save_raw("floorplan_links.json", json.dumps(fp_links, indent=1))
 
         # Map cards carry each unit's amenity tags; only fall back to floor plan pages for units without them.
