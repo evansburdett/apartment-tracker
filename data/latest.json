@@ -1,17 +1,525 @@
 {
  "date": "2026-11-29",
  "property": "Park 35",
- "status": "error",
+ "status": "ok",
  "mode": "browser_batch",
- "units": [],
- "errors": [
-  "RuntimeError('beans map fetch failed in both direct and browser-batch modes')"
+ "units": [
+  {
+   "unit": "147",
+   "unit_space_id": "4862554",
+   "floorplan_id": "1040036",
+   "floorplan": "Southside L",
+   "beds": 2,
+   "sqft": 1218,
+   "floor": 1,
+   "available": "Now",
+   "total_monthly_13mo": 2387.65,
+   "tags": [
+    "Golf Course View 7",
+    "Balcony"
+   ],
+   "view": "Golf course",
+   "porch": "Balcony",
+   "meets_criteria": true,
+   "top_floor": false,
+   "movein_prices": [
+    {
+     "move_in": "2026-12-06",
+     "base_rent": 2313.0,
+     "total_by_term": {
+      "13": 2387.65,
+      "12": 2387.65,
+      "11": 2387.65,
+      "10": 2387.65,
+      "9": 2387.65,
+      "6": 2637.65,
+      "4": 2637.65
+     }
+    }
+   ],
+   "base_rent": 2313.0
+  },
+  {
+   "unit": "G19",
+   "unit_space_id": "4862780",
+   "floorplan_id": "1040029",
+   "floorplan": "Hollywood C",
+   "beds": 2,
+   "sqft": 1028,
+   "floor": 0,
+   "available": "Now",
+   "total_monthly_13mo": 1920.65,
+   "tags": [],
+   "view": "Garage level (untagged)",
+   "porch": "None listed",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "106",
+   "unit_space_id": "4862523",
+   "floorplan_id": "1040022",
+   "floorplan": "Ensley C",
+   "beds": 3,
+   "sqft": 1432,
+   "floor": 1,
+   "available": "Now",
+   "total_monthly_13mo": 2512.65,
+   "tags": [
+    "Pool view",
+    "Balcony"
+   ],
+   "view": "Pool",
+   "porch": "Balcony",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "202",
+   "unit_space_id": "4862571",
+   "floorplan_id": "1040019",
+   "floorplan": "Westside I",
+   "beds": 2,
+   "sqft": 1106,
+   "floor": 2,
+   "available": "Now",
+   "total_monthly_13mo": 2058.65,
+   "tags": [
+    "Pool view",
+    "Balcony"
+   ],
+   "view": "Pool",
+   "porch": "Balcony",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "G25",
+   "unit_space_id": "4862783",
+   "floorplan_id": "1040053",
+   "floorplan": "Crestline L",
+   "beds": 1,
+   "sqft": 920,
+   "floor": 0,
+   "available": "Now",
+   "total_monthly_13mo": 1783.65,
+   "tags": [],
+   "view": "Garage level (untagged)",
+   "porch": "None listed",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "422",
+   "unit_space_id": "4862703",
+   "floorplan_id": "1040026",
+   "floorplan": "Hollywood B",
+   "beds": 2,
+   "sqft": 1023,
+   "floor": 4,
+   "available": "Now",
+   "total_monthly_13mo": 2145.65,
+   "tags": [
+    "Pool view",
+    "Top Floor",
+    "Balcony"
+   ],
+   "view": "Pool",
+   "porch": "Balcony",
+   "meets_criteria": false,
+   "top_floor": true,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "460",
+   "unit_space_id": "4862733",
+   "floorplan_id": "1040023",
+   "floorplan": "Magnolia F",
+   "beds": 1,
+   "sqft": 706,
+   "floor": 4,
+   "available": "Now",
+   "total_monthly_13mo": 1574.65,
+   "tags": [
+    "Juliet Balcony"
+   ],
+   "view": "Street (untagged)",
+   "porch": "Juliet",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "419",
+   "unit_space_id": "4862700",
+   "floorplan_id": "1040029",
+   "floorplan": "Hollywood C",
+   "beds": 2,
+   "sqft": 1028,
+   "floor": 4,
+   "available": "Now",
+   "total_monthly_13mo": 2199.65,
+   "tags": [
+    "Top Floor",
+    "Golf Course View 6",
+    "Juliet Balcony"
+   ],
+   "view": "Golf course",
+   "porch": "Juliet",
+   "meets_criteria": false,
+   "top_floor": true,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "314",
+   "unit_space_id": "4862633",
+   "floorplan_id": "1040026",
+   "floorplan": "Hollywood B",
+   "beds": 2,
+   "sqft": 1023,
+   "floor": 3,
+   "available": "Now",
+   "total_monthly_13mo": 2198.65,
+   "tags": [
+    "Pool view",
+    "Balcony"
+   ],
+   "view": "Pool",
+   "porch": "Balcony",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "559",
+   "unit_space_id": "4862758",
+   "floorplan_id": "1040037",
+   "floorplan": "Avondale C",
+   "beds": 1,
+   "sqft": 673,
+   "floor": 5,
+   "available": "Now",
+   "total_monthly_13mo": 1644.65,
+   "tags": [
+    "Golf Course View 8",
+    "Top Floor",
+    "Juliet Balcony"
+   ],
+   "view": "Golf course",
+   "porch": "Juliet",
+   "meets_criteria": false,
+   "top_floor": true,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "552",
+   "unit_space_id": "4862751",
+   "floorplan_id": "1040023",
+   "floorplan": "Magnolia F",
+   "beds": 1,
+   "sqft": 706,
+   "floor": 5,
+   "available": "Dec 04, 2026",
+   "total_monthly_13mo": 1619.65,
+   "tags": [
+    "Top Floor",
+    "Juliet Balcony"
+   ],
+   "view": "Street (untagged)",
+   "porch": "Juliet",
+   "meets_criteria": false,
+   "top_floor": true,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "173",
+   "unit_space_id": "4862563",
+   "floorplan_id": "1040040",
+   "floorplan": "Lakeview A",
+   "beds": 1,
+   "sqft": 965,
+   "floor": 1,
+   "available": "Dec 11, 2026",
+   "total_monthly_13mo": 1934.65,
+   "tags": [],
+   "view": "Street (untagged)",
+   "porch": "None listed",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "428",
+   "unit_space_id": "4862709",
+   "floorplan_id": "1040044",
+   "floorplan": "Altamont K",
+   "beds": 1,
+   "sqft": 889,
+   "floor": 4,
+   "available": "Dec 30, 2026",
+   "total_monthly_13mo": 1725.65,
+   "tags": [
+    "Pool view",
+    "Top Floor",
+    "Modified",
+    "Juliet Balcony"
+   ],
+   "view": "Pool",
+   "porch": "Juliet",
+   "meets_criteria": false,
+   "top_floor": true,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "413",
+   "unit_space_id": "4862694",
+   "floorplan_id": "1040021",
+   "floorplan": "ForestPark H",
+   "beds": 2,
+   "sqft": 1082,
+   "floor": 4,
+   "available": "Jan 13, 2027",
+   "total_monthly_13mo": 2049.65,
+   "tags": [
+    "Top Floor"
+   ],
+   "view": "Street (untagged)",
+   "porch": "None listed",
+   "meets_criteria": false,
+   "top_floor": true,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "102",
+   "unit_space_id": "4862520",
+   "floorplan_id": "1040019",
+   "floorplan": "Westside I",
+   "beds": 2,
+   "sqft": 1106,
+   "floor": 1,
+   "available": "Jan 22, 2027",
+   "total_monthly_13mo": 2183.65,
+   "tags": [
+    "Pool view",
+    "Balcony"
+   ],
+   "view": "Pool",
+   "porch": "Balcony",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "207",
+   "unit_space_id": "4862576",
+   "floorplan_id": "1040023",
+   "floorplan": "Magnolia F",
+   "beds": 1,
+   "sqft": 706,
+   "floor": 2,
+   "available": "Jan 25, 2027",
+   "total_monthly_13mo": 1619.65,
+   "tags": [],
+   "view": "Street (untagged)",
+   "porch": "None listed",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "117",
+   "unit_space_id": "4862534",
+   "floorplan_id": "1040027",
+   "floorplan": "Caldwell B",
+   "beds": 1,
+   "sqft": 667,
+   "floor": 1,
+   "available": "Jan 22, 2027",
+   "total_monthly_13mo": 1589.65,
+   "tags": [],
+   "view": "Street (untagged)",
+   "porch": "None listed",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "359",
+   "unit_space_id": "4862666",
+   "floorplan_id": "1040037",
+   "floorplan": "Avondale C",
+   "beds": 1,
+   "sqft": 673,
+   "floor": 3,
+   "available": "Jan 27, 2027",
+   "total_monthly_13mo": 1633.65,
+   "tags": [
+    "Golf Course View 3",
+    "Juliet Balcony"
+   ],
+   "view": "Golf course",
+   "porch": "Juliet",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "462",
+   "unit_space_id": "4862735",
+   "floorplan_id": "1040047",
+   "floorplan": "Eastside O",
+   "beds": 2,
+   "sqft": 1232,
+   "floor": 4,
+   "available": "Jan 18, 2027",
+   "total_monthly_13mo": 2488.65,
+   "tags": [
+    "Balcony"
+   ],
+   "view": "Street (untagged)",
+   "porch": "Balcony",
+   "meets_criteria": true,
+   "top_floor": false,
+   "movein_prices": [
+    {
+     "move_in": "2027-01-18",
+     "base_rent": 2414.0,
+     "total_by_term": {
+      "13": 2488.65,
+      "12": 2488.65,
+      "11": 2488.65,
+      "10": 2488.65,
+      "9": 2488.65,
+      "8": 2488.65,
+      "5": 2738.65,
+      "3": 2738.65
+     }
+    },
+    {
+     "move_in": "2027-01-25",
+     "base_rent": 2414.0,
+     "total_by_term": {
+      "13": 2488.65,
+      "12": 2488.65,
+      "11": 2488.65,
+      "10": 2488.65,
+      "9": 2488.65,
+      "8": 2488.65,
+      "5": 2738.65,
+      "3": 2738.65
+     }
+    },
+    {
+     "move_in": "2027-02-01",
+     "base_rent": 2414.0,
+     "total_by_term": {
+      "13": 2488.65,
+      "12": 2488.65,
+      "11": 2488.65,
+      "10": 2488.65,
+      "9": 2488.65,
+      "8": 2488.65,
+      "5": 2738.65,
+      "3": 2738.65
+     }
+    }
+   ],
+   "base_rent": 2414.0
+  },
+  {
+   "unit": "553",
+   "unit_space_id": "4862752",
+   "floorplan_id": "1040050",
+   "floorplan": "GlenIris I",
+   "beds": 1,
+   "sqft": 844,
+   "floor": 5,
+   "available": "Jan 18, 2027",
+   "total_monthly_13mo": 2048.65,
+   "tags": [
+    "Top Floor",
+    "14 ft Ceiling",
+    "Golf Course View 10",
+    "Balcony"
+   ],
+   "view": "Golf course",
+   "porch": "Balcony",
+   "meets_criteria": true,
+   "top_floor": true,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "331",
+   "unit_space_id": "4862649",
+   "floorplan_id": "1040021",
+   "floorplan": "ForestPark H",
+   "beds": 2,
+   "sqft": 1082,
+   "floor": 3,
+   "available": "Jan 29, 2027",
+   "total_monthly_13mo": 2171.65,
+   "tags": [
+    "Golf Course View 8",
+    "Juliet Balcony"
+   ],
+   "view": "Golf course",
+   "porch": "Juliet",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "571",
+   "unit_space_id": "4862770",
+   "floorplan_id": "1040049",
+   "floorplan": "Hollywood D",
+   "beds": 2,
+   "sqft": 1038,
+   "floor": 5,
+   "available": "Feb 14, 2027",
+   "total_monthly_13mo": 2341.65,
+   "tags": [
+    "Golf Course View 8",
+    "Top Floor",
+    "Juliet Balcony"
+   ],
+   "view": "Golf course",
+   "porch": "Juliet",
+   "meets_criteria": false,
+   "top_floor": true,
+   "movein_prices": [],
+   "base_rent": null
+  }
  ],
+ "errors": [],
  "fetch_stats": {
   "direct_ok": 0,
   "direct_blocked": 0,
-  "proxy_ok": 0,
-  "proxy_fail": 5
+  "proxy_ok": 2,
+  "proxy_fail": 0
  },
- "attempts_today": 2
+ "attempts_today": 3
 }
