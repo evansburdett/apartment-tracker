@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "property": "Park 35",
  "status": "ok",
  "mode": "browser_batch",
@@ -24,7 +24,7 @@
    "top_floor": false,
    "movein_prices": [
     {
-     "move_in": "2026-12-06",
+     "move_in": "2026-12-07",
      "base_rent": 2313.0,
      "total_by_term": {
       "13": 2387.65,
@@ -264,29 +264,6 @@
    "base_rent": null
   },
   {
-   "unit": "428",
-   "unit_space_id": "4862709",
-   "floorplan_id": "1040044",
-   "floorplan": "Altamont K",
-   "beds": 1,
-   "sqft": 889,
-   "floor": 4,
-   "available": "Dec 30, 2026",
-   "total_monthly_13mo": 1725.65,
-   "tags": [
-    "Pool view",
-    "Top Floor",
-    "Modified",
-    "Juliet Balcony"
-   ],
-   "view": "Pool",
-   "porch": "Juliet",
-   "meets_criteria": false,
-   "top_floor": true,
-   "movein_prices": [],
-   "base_rent": null
-  },
-  {
    "unit": "413",
    "unit_space_id": "4862694",
    "floorplan_id": "1040021",
@@ -322,6 +299,27 @@
    ],
    "view": "Pool",
    "porch": "Balcony",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
+   "unit": "331",
+   "unit_space_id": "4862649",
+   "floorplan_id": "1040021",
+   "floorplan": "ForestPark H",
+   "beds": 2,
+   "sqft": 1082,
+   "floor": 3,
+   "available": "Jan 29, 2027",
+   "total_monthly_13mo": 2171.65,
+   "tags": [
+    "Golf Course View 8",
+    "Juliet Balcony"
+   ],
+   "view": "Golf course",
+   "porch": "Juliet",
    "meets_criteria": false,
    "top_floor": false,
    "movein_prices": [],
@@ -471,27 +469,6 @@
    "base_rent": null
   },
   {
-   "unit": "331",
-   "unit_space_id": "4862649",
-   "floorplan_id": "1040021",
-   "floorplan": "ForestPark H",
-   "beds": 2,
-   "sqft": 1082,
-   "floor": 3,
-   "available": "Jan 29, 2027",
-   "total_monthly_13mo": 2171.65,
-   "tags": [
-    "Golf Course View 8",
-    "Juliet Balcony"
-   ],
-   "view": "Golf course",
-   "porch": "Juliet",
-   "meets_criteria": false,
-   "top_floor": false,
-   "movein_prices": [],
-   "base_rent": null
-  },
-  {
    "unit": "571",
    "unit_space_id": "4862770",
    "floorplan_id": "1040049",
@@ -521,5 +498,5 @@
   "proxy_ok": 2,
   "proxy_fail": 0
  },
- "attempts_today": 3
+ "attempts_today": 1
 }
