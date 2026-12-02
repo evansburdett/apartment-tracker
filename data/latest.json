@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "property": "Park 35",
  "status": "ok",
  "mode": "browser_batch",
@@ -24,7 +24,7 @@
    "top_floor": false,
    "movein_prices": [
     {
-     "move_in": "2026-12-08",
+     "move_in": "2026-12-09",
      "base_rent": 2313.0,
      "total_by_term": {
       "13": 2387.65,
@@ -126,7 +126,7 @@
    "sqft": 1023,
    "floor": 4,
    "available": "Now",
-   "total_monthly_13mo": 2145.65,
+   "total_monthly_13mo": 2124.65,
    "tags": [
     "Pool view",
     "Top Floor",
@@ -381,69 +381,6 @@
    "top_floor": false,
    "movein_prices": [],
    "base_rent": null
-  },
-  {
-   "unit": "462",
-   "unit_space_id": "4862735",
-   "floorplan_id": "1040047",
-   "floorplan": "Eastside O",
-   "beds": 2,
-   "sqft": 1232,
-   "floor": 4,
-   "available": "Jan 18, 2027",
-   "total_monthly_13mo": 2476.65,
-   "tags": [
-    "Balcony"
-   ],
-   "view": "Street (untagged)",
-   "porch": "Balcony",
-   "meets_criteria": true,
-   "top_floor": false,
-   "movein_prices": [
-    {
-     "move_in": "2027-01-18",
-     "base_rent": 2402.0,
-     "total_by_term": {
-      "13": 2476.65,
-      "12": 2476.65,
-      "11": 2476.65,
-      "10": 2476.65,
-      "9": 2476.65,
-      "8": 2476.65,
-      "5": 2726.65,
-      "3": 2726.65
-     }
-    },
-    {
-     "move_in": "2027-01-25",
-     "base_rent": 2402.0,
-     "total_by_term": {
-      "13": 2476.65,
-      "12": 2476.65,
-      "11": 2476.65,
-      "10": 2476.65,
-      "9": 2476.65,
-      "8": 2476.65,
-      "5": 2726.65,
-      "3": 2726.65
-     }
-    },
-    {
-     "move_in": "2027-02-01",
-     "base_rent": 2402.0,
-     "total_by_term": {
-      "13": 2476.65,
-      "12": 2476.65,
-      "11": 2476.65,
-      "10": 2476.65,
-      "9": 2476.65,
-      "8": 2476.65,
-      "5": 2726.65,
-      "3": 2726.65
-     }
-    }
-   ],
-   "base_rent": 2402.0
   },
   {
    "unit": "553",
