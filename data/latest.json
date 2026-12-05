@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "property": "Park 35",
  "status": "ok",
  "mode": "browser_batch",
@@ -24,7 +24,7 @@
    "top_floor": false,
    "movein_prices": [
     {
-     "move_in": "2026-12-11",
+     "move_in": "2026-12-12",
      "base_rent": 2301.0,
      "total_by_term": {
       "13": 2375.65,
@@ -66,7 +66,7 @@
    "sqft": 1432,
    "floor": 1,
    "available": "Now",
-   "total_monthly_13mo": 2512.65,
+   "total_monthly_13mo": 2486.65,
    "tags": [
     "Pool view",
     "Balcony"
@@ -296,7 +296,7 @@
    "sqft": 844,
    "floor": 5,
    "available": "Jan 18, 2027",
-   "total_monthly_13mo": 2030.65,
+   "total_monthly_13mo": 2021.65,
    "tags": [
     "Top Floor",
     "14 ft Ceiling",
