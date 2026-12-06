@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "property": "Park 35",
  "status": "ok",
  "mode": "browser_batch",
@@ -22,22 +22,8 @@
    "porch": "Balcony",
    "meets_criteria": true,
    "top_floor": false,
-   "movein_prices": [
-    {
-     "move_in": "2026-12-12",
-     "base_rent": 2301.0,
-     "total_by_term": {
-      "13": 2375.65,
-      "12": 2375.65,
-      "11": 2375.65,
-      "10": 2375.65,
-      "9": 2375.65,
-      "6": 2625.65,
-      "4": 2625.65
-     }
-    }
-   ],
-   "base_rent": 2301.0
+   "movein_prices": [],
+   "base_rent": null
   },
   {
    "unit": "G19",
@@ -453,12 +439,14 @@
    "base_rent": null
   }
  ],
- "errors": [],
+ "errors": [
+  "all rent-calculator requests failed"
+ ],
  "fetch_stats": {
   "direct_ok": 0,
   "direct_blocked": 0,
-  "proxy_ok": 2,
-  "proxy_fail": 0
+  "proxy_ok": 1,
+  "proxy_fail": 1
  },
  "attempts_today": 1
 }
