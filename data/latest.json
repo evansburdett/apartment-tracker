@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "property": "Park 35",
  "status": "error",
  "mode": "browser_batch",
@@ -13,5 +13,5 @@
   "proxy_ok": 0,
   "proxy_fail": 5
  },
- "attempts_today": 2
+ "attempts_today": 1
 }
