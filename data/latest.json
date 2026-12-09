@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "property": "Park 35",
  "status": "ok",
  "mode": "browser_batch",
@@ -13,7 +13,7 @@
    "sqft": 1218,
    "floor": 1,
    "available": "Now",
-   "total_monthly_13mo": 2375.65,
+   "total_monthly_13mo": 2319.65,
    "tags": [
     "Golf Course View 7",
     "Balcony"
@@ -24,20 +24,33 @@
    "top_floor": false,
    "movein_prices": [
     {
-     "move_in": "2026-12-15",
-     "base_rent": 2301.0,
+     "move_in": "2026-12-16",
+     "base_rent": 2245.0,
      "total_by_term": {
-      "13": 2375.65,
-      "12": 2375.65,
-      "11": 2375.65,
-      "10": 2375.65,
-      "9": 2375.65,
-      "6": 2625.65,
-      "4": 2625.65
+      "13": 2319.65,
+      "12": 2319.65,
+      "11": 2319.65,
+      "10": 2319.65,
+      "9": 2319.65,
+      "6": 2569.65,
+      "4": 2569.65
+     }
+    },
+    {
+     "move_in": "2026-12-23",
+     "base_rent": 2245.0,
+     "total_by_term": {
+      "13": 2319.65,
+      "12": 2319.65,
+      "11": 2319.65,
+      "10": 2319.65,
+      "9": 2319.65,
+      "6": 2569.65,
+      "4": 2569.65
      }
     }
    ],
-   "base_rent": 2301.0
+   "base_rent": 2245.0
   },
   {
    "unit": "G19",
@@ -48,7 +61,7 @@
    "sqft": 1028,
    "floor": 0,
    "available": "Now",
-   "total_monthly_13mo": 1910.65,
+   "total_monthly_13mo": 1869.65,
    "tags": [],
    "view": "Garage level (untagged)",
    "porch": "None listed",
@@ -130,7 +143,7 @@
    "sqft": 673,
    "floor": 5,
    "available": "Now",
-   "total_monthly_13mo": 1637.65,
+   "total_monthly_13mo": 1662.65,
    "tags": [
     "Golf Course View 8",
     "Top Floor",
@@ -166,26 +179,6 @@
    "base_rent": null
   },
   {
-   "unit": "205",
-   "unit_space_id": "4862574",
-   "floorplan_id": "1040021",
-   "floorplan": "ForestPark H",
-   "beds": 2,
-   "sqft": 1082,
-   "floor": 2,
-   "available": "Dec 23, 2026",
-   "total_monthly_13mo": 2024.65,
-   "tags": [
-    "Juliet Balcony"
-   ],
-   "view": "Street (untagged)",
-   "porch": "Juliet",
-   "meets_criteria": false,
-   "top_floor": false,
-   "movein_prices": [],
-   "base_rent": null
-  },
-  {
    "unit": "G21",
    "unit_space_id": "4862781",
    "floorplan_id": "1040052",
@@ -215,8 +208,8 @@
    "beds": 1,
    "sqft": 663,
    "floor": 4,
-   "available": "Dec 18, 2026",
-   "total_monthly_13mo": 1624.65,
+   "available": "Dec 15, 2026",
+   "total_monthly_13mo": 1634.65,
    "tags": [
     "Pool view",
     "Top Floor",
@@ -230,6 +223,26 @@
    "base_rent": null
   },
   {
+   "unit": "205",
+   "unit_space_id": "4862574",
+   "floorplan_id": "1040021",
+   "floorplan": "ForestPark H",
+   "beds": 2,
+   "sqft": 1082,
+   "floor": 2,
+   "available": "Dec 23, 2026",
+   "total_monthly_13mo": 2024.65,
+   "tags": [
+    "Juliet Balcony"
+   ],
+   "view": "Street (untagged)",
+   "porch": "Juliet",
+   "meets_criteria": false,
+   "top_floor": false,
+   "movein_prices": [],
+   "base_rent": null
+  },
+  {
    "unit": "173",
    "unit_space_id": "4862563",
    "floorplan_id": "1040040",
@@ -238,7 +251,7 @@
    "sqft": 965,
    "floor": 1,
    "available": "Dec 11, 2026",
-   "total_monthly_13mo": 1925.65,
+   "total_monthly_13mo": 1935.65,
    "tags": [],
    "view": "Street (untagged)",
    "porch": "None listed",
@@ -269,22 +282,20 @@
    "base_rent": null
   },
   {
-   "unit": "413",
-   "unit_space_id": "4862694",
-   "floorplan_id": "1040021",
-   "floorplan": "ForestPark H",
-   "beds": 2,
-   "sqft": 1082,
-   "floor": 4,
-   "available": "Jan 13, 2027",
-   "total_monthly_13mo": 2039.65,
-   "tags": [
-    "Top Floor"
-   ],
-   "view": "Street (untagged)",
+   "unit": "G33",
+   "unit_space_id": "4862786",
+   "floorplan_id": "1040023",
+   "floorplan": "Magnolia F",
+   "beds": 1,
+   "sqft": 706,
+   "floor": 0,
+   "available": "Jan 16, 2027",
+   "total_monthly_13mo": 1574.65,
+   "tags": [],
+   "view": "Garage level (untagged)",
    "porch": "None listed",
    "meets_criteria": false,
-   "top_floor": true,
+   "top_floor": false,
    "movein_prices": [],
    "base_rent": null
   },
@@ -297,7 +308,7 @@
    "sqft": 844,
    "floor": 5,
    "available": "Jan 18, 2027",
-   "total_monthly_13mo": 2021.65,
+   "total_monthly_13mo": 2032.65,
    "tags": [
     "Top Floor",
     "14 ft Ceiling",
@@ -341,7 +352,7 @@
    "sqft": 667,
    "floor": 1,
    "available": "Jan 22, 2027",
-   "total_monthly_13mo": 1566.65,
+   "total_monthly_13mo": 1576.65,
    "tags": [],
    "view": "Street (untagged)",
    "porch": "None listed",
@@ -380,7 +391,7 @@
    "sqft": 706,
    "floor": 2,
    "available": "Jan 25, 2027",
-   "total_monthly_13mo": 1582.65,
+   "total_monthly_13mo": 1592.65,
    "tags": [],
    "view": "Street (untagged)",
    "porch": "None listed",
@@ -398,7 +409,7 @@
    "sqft": 673,
    "floor": 3,
    "available": "Jan 27, 2027",
-   "total_monthly_13mo": 1604.65,
+   "total_monthly_13mo": 1629.65,
    "tags": [
     "Golf Course View 3",
     "Juliet Balcony"
@@ -419,7 +430,7 @@
    "sqft": 1038,
    "floor": 5,
    "available": "Feb 14, 2027",
-   "total_monthly_13mo": 2331.65,
+   "total_monthly_13mo": 2341.65,
    "tags": [
     "Golf Course View 8",
     "Top Floor",
@@ -441,7 +452,7 @@
    "sqft": 663,
    "floor": 3,
    "available": "Feb 25, 2027",
-   "total_monthly_13mo": 1675.65,
+   "total_monthly_13mo": 1686.65,
    "tags": [
     "Pool view",
     "Juliet Balcony"
@@ -452,6 +463,73 @@
    "top_floor": false,
    "movein_prices": [],
    "base_rent": null
+  },
+  {
+   "unit": "471",
+   "unit_space_id": "4862744",
+   "floorplan_id": "1040049",
+   "floorplan": "Hollywood D",
+   "beds": 2,
+   "sqft": 1038,
+   "floor": 4,
+   "available": "Mar 13, 2027",
+   "total_monthly_13mo": 2208.65,
+   "tags": [
+    "Golf Course View 8",
+    "Balcony"
+   ],
+   "view": "Golf course",
+   "porch": "Balcony",
+   "meets_criteria": true,
+   "top_floor": false,
+   "movein_prices": [
+    {
+     "move_in": "2027-03-13",
+     "base_rent": 2134.0,
+     "total_by_term": {
+      "13": 2208.65,
+      "12": 2208.65,
+      "11": 2208.65,
+      "10": 2208.65,
+      "9": 2208.65,
+      "8": 2208.65,
+      "7": 2208.65,
+      "6": 2458.65,
+      "3": 2458.65
+     }
+    },
+    {
+     "move_in": "2027-03-20",
+     "base_rent": 2134.0,
+     "total_by_term": {
+      "13": 2208.65,
+      "12": 2208.65,
+      "11": 2208.65,
+      "10": 2208.65,
+      "9": 2208.65,
+      "8": 2208.65,
+      "7": 2208.65,
+      "6": 2458.65,
+      "3": 2458.65
+     }
+    },
+    {
+     "move_in": "2027-03-27",
+     "base_rent": 2134.0,
+     "total_by_term": {
+      "13": 2208.65,
+      "12": 2208.65,
+      "11": 2208.65,
+      "10": 2208.65,
+      "9": 2208.65,
+      "8": 2208.65,
+      "7": 2208.65,
+      "6": 2458.65,
+      "3": 2458.65
+     }
+    }
+   ],
+   "base_rent": 2134.0
   }
  ],
  "errors": [],
@@ -461,5 +539,5 @@
   "proxy_ok": 2,
   "proxy_fail": 0
  },
- "attempts_today": 2
+ "attempts_today": 1
 }
